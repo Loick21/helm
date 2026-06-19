@@ -1,4 +1,4 @@
 replicas: 2
 
 image:
-  tag: 5.0.0-SNAPSHOT
+  tag: 5.0.1-SNAPSHOT
